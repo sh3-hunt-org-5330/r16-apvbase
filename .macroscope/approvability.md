@@ -1,6 +1,8 @@
 ---
 alwaysApprove:
-  - "**"
+  - "docs/**"
+neverApprove:
+  - "app/**"
 ---
 
-Routine changes.
+Changes under app/ always need a human reviewer.
